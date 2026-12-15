@@ -3,124 +3,219 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#6f3d32">
-<meta name="description" content="Order cakes, pastries and cupcakes from The Sweet Spot. Society delivery available.">
-<title>The Sweet Spot | Order Cakes & Treats</title>
+<meta name="theme-color" content="#1d1442">
+<meta name="description" content="Order premium cakes, pastries and cupcakes from The Sweet Spot. Society delivery available.">
+<title>The Sweet Spot | Premium Cakes & Treats</title>
 <style>
-:root{color-scheme:light;--brown:#693c32;--pink:#f7dfda;--cream:#fffaf6;--ink:#332622;--muted:#796963;--line:#efdfd7;--green:#16864c}
-*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-header{background:linear-gradient(135deg,#fff0e9,#f4d9d4);padding:25px 16px;text-align:center}
-.brand{font:700 clamp(30px,7vw,48px)/1.1 Georgia,serif;color:var(--brown);letter-spacing:-1px}.tag{font:italic 16px Georgia,serif;color:#80574d;margin-top:8px}
-nav{position:sticky;top:0;z-index:2;display:flex;justify-content:center;gap:22px;flex-wrap:wrap;background:#fff;border-bottom:1px solid var(--line);padding:12px}
-nav a{color:var(--brown);text-decoration:none;font-size:14px;font-weight:700}
-main{max-width:960px;margin:auto;padding:18px 14px 42px}.hero{background:var(--brown);color:white;border-radius:20px;text-align:center;padding:27px 18px;margin:5px 0 25px}
-.hero h1{font:700 29px Georgia,serif;margin:0 0 8px}.hero p{margin:0;color:#f8e8e1}
-h2{font:700 26px Georgia,serif;color:var(--brown);margin:24px 0 12px}
+:root{color-scheme:light;--navy:#1d1442;--royal:#3e2a7e;--gold:#c9a24b;--gold2:#ecd9a2;--ivory:#fbf8f1;--ink:#251d3b;--muted:#6f6786;--line:#e6dfef;--green:#16864c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.serif,h1,h2,h3,.brand{font-family:"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif}
+header{background:radial-gradient(circle at 50% 0,#3e2a7e,#1d1442 70%);color:#fff;text-align:center;padding:30px 16px 26px;border-bottom:3px solid var(--gold)}
+.brand{font-size:clamp(32px,8vw,52px);font-weight:700;letter-spacing:1px;color:var(--gold2);line-height:1.1}
+.tag{font-style:italic;color:#d9d0ef;margin-top:8px;font-family:Palatino,Georgia,serif}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:center;gap:24px;flex-wrap:wrap;background:#fff;border-bottom:1px solid var(--line);padding:12px}
+nav a{color:var(--royal);text-decoration:none;font-size:14px;font-weight:700}
+main{max-width:980px;margin:auto;padding:20px 14px 44px}
+.hero{background:linear-gradient(135deg,var(--navy),var(--royal));color:#fff;border:1px solid var(--gold);border-radius:22px;text-align:center;padding:34px 18px;margin:6px 0 28px}
+.hero h1{font-size:clamp(24px,5vw,34px);margin:0 0 10px;color:var(--gold2)}
+.hero p{margin:0 0 18px;color:#e4defa}
+.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;border:0;border-radius:12px;font-weight:700;padding:12px 20px;cursor:pointer;font-size:15px}
+.gold{background:var(--gold);color:var(--navy)}.ghost{background:transparent;color:#fff;border:1px solid var(--gold2)}
+h2{font-size:28px;color:var(--navy);margin:26px 0 6px}
 .notice{font-size:13px;color:var(--muted);margin:0 0 14px}
-.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
-.card{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden}.art{height:125px;display:grid;place-items:center;font-size:58px;background:linear-gradient(135deg,#f9e8df,#f2d1ca)}
-.info{padding:12px}.info h3{font-size:16px;margin:0 0 3px}.desc{font-size:12px;color:var(--muted);min-height:34px}.price{font-weight:800;color:var(--brown);margin:7px 0}
-button{border:0;border-radius:10px;background:var(--brown);color:#fff;font-weight:750;padding:11px 14px;cursor:pointer}.add{width:100%}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #d19c65;outline-offset:2px}
-.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:19px}
-label{display:block;font-size:13px;font-weight:750;margin:12px 0 5px}
-input,select,textarea{width:100%;padding:12px;border:1px solid #d9c9c1;border-radius:9px;background:white;color:var(--ink);font:inherit}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.chip{background:#fff;color:var(--royal);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px}
+.chip[aria-pressed=true]{background:var(--royal);color:#fff;border-color:var(--royal)}
+.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 4px 14px rgba(29,20,66,.06)}
+.art{height:130px;display:grid;place-items:center;font-size:58px;background:linear-gradient(135deg,#f3ecff,#f8efd8);overflow:hidden}
+.art img{width:100%;height:100%;object-fit:cover}
+.info{padding:12px}.info h3{font-size:17px;margin:0 0 3px;color:var(--navy)}
+.desc{font-size:12.5px;color:var(--muted);min-height:34px}.price{font-weight:800;color:var(--royal);font-size:18px;margin:7px 0}
+button{font:inherit;border:0;border-radius:10px;background:var(--royal);color:#fff;font-weight:700;padding:11px 14px;cursor:pointer}
+button:disabled{background:#c9c3d6;cursor:not-allowed}.add{width:100%}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.panel{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:16px;padding:18px;margin-top:22px}
+label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d6cde6;border-radius:9px;background:#fff;color:var(--ink);font:inherit}
 textarea{min-height:72px;resize:vertical}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.cartline{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid #f0e8e3;font-size:14px}
-.qty{display:flex;align-items:center;gap:8px;white-space:nowrap}.qty button{padding:3px 10px}
-.total{display:flex;justify-content:space-between;font-size:19px;font-weight:800;color:var(--brown);margin:14px 0}
-.empty,.small{font-size:13px;color:var(--muted)}.whatsapp{width:100%;background:var(--green);padding:14px;font-size:16px}
-footer{text-align:center;background:#f7e7df;padding:22px 14px;color:#75554c;font-size:13px}
-@media(min-width:650px){.products{grid-template-columns:repeat(3,minmax(0,1fr))}.art{height:160px}}
+.cartline{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid #eee8f5;font-size:14px}
+.qty{display:flex;align-items:center;gap:8px}.qty button{padding:3px 11px}
+.total{display:flex;justify-content:space-between;font-size:20px;font-weight:800;color:var(--navy);margin:14px 0}
+.empty,.small{font-size:13px;color:var(--muted)}
+.whatsapp{width:100%;background:var(--green);padding:15px;font-size:16px}
+footer{text-align:center;background:var(--navy);color:#cfc6ea;padding:26px 14px;font-size:13px;border-top:3px solid var(--gold)}
+footer strong{color:var(--gold2);font-size:16px}footer a{color:var(--gold2)}
+.link{background:none;color:#9b90c4;text-decoration:underline;padding:6px;font-size:12px;font-weight:400;margin-top:8px}
+dialog{width:min(640px,94vw);max-height:92vh;border:1px solid var(--gold);border-radius:18px;padding:0;color:var(--ink)}
+dialog::backdrop{background:rgba(29,20,66,.6)}
+.dhead{display:flex;justify-content:space-between;align-items:center;background:var(--navy);color:var(--gold2);padding:14px 18px}
+.dhead h2{margin:0;color:var(--gold2);font-size:20px}.dbody{padding:16px 18px 20px}
+.mini{padding:7px 11px;font-size:13px}.danger{background:#a3283a}.alt{background:#fff;color:var(--royal);border:1px solid var(--royal)}
+.item{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid #eee8f5;font-size:14px;flex-wrap:wrap}
+.acts{display:flex;gap:6px;flex-wrap:wrap}
+@media(min-width:650px){.products{grid-template-columns:repeat(3,minmax(0,1fr))}.art{height:165px}}
 @media(max-width:390px){.row{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <header><div class="brand">The Sweet Spot</div><div class="tag">Every Bite, A Little Happiness!</div></header>
 <nav aria-label="Main navigation"><a href="#menu">Our Menu</a><a href="#order">Place an Order</a><a href="#delivery">Delivery</a></nav>
 <main>
-<section class="hero"><h1>A little sweetness for every celebration 🍰</h1><p>Cakes • Pastries • Cupcakes<br>Freshly prepared treats with delivery within your society.</p></section>
-<section id="menu"><h2>Our Menu</h2><p class="notice">Sample prices only. Confirm actual prices and availability with the shop.</p><div class="products" id="products"></div></section>
+<section class="hero"><h1>Handcrafted cakes for every celebration 🎂</h1><p>Cakes • Pastries • Cupcakes<br>Freshly prepared, delivered within your society.</p>
+<div class="cta"><a class="btn gold" href="#menu">Browse menu</a><a class="btn ghost" href="tel:+917776802298">Call 7776802298</a></div></section>
+<section id="menu"><h2>Our Menu</h2><p class="notice">Prices shown are starting prices. Final price and availability are confirmed on WhatsApp.</p>
+<div class="chips" id="chips" role="group" aria-label="Filter menu"></div><div class="products" id="products"></div></section>
 <section class="panel" id="order">
 <h2 style="margin-top:0">Your Order</h2><div id="cart" aria-live="polite"><p class="empty">Your cart is empty. Add an item from the menu.</p></div>
 <div class="total"><span>Estimated total</span><span id="total">₹0</span></div>
-<label for="customer">Your name *</label><input id="customer" maxlength="60" autocomplete="name" required>
-<div class="row"><div><label for="phone">Mobile number *</label><input id="phone" inputmode="numeric" maxlength="10" autocomplete="tel-national" required></div><div><label for="flat">Flat / Building *</label><input id="flat" maxlength="80" required></div></div>
-<label for="date">Delivery date *</label><input id="date" type="date" required>
-<div class="row"><div><label for="time">Preferred time *</label><select id="time" required><option value="">Select time</option><option>10 AM – 12 PM</option><option>12 PM – 2 PM</option><option>2 PM – 5 PM</option><option>5 PM – 8 PM</option></select></div><div><label for="occasion">Occasion</label><select id="occasion"><option>Everyday treat</option><option>Birthday</option><option>Anniversary</option><option>Celebration</option><option>Other</option></select></div></div>
+<label for="customer">Your name *</label><input id="customer" maxlength="60" autocomplete="name">
+<div class="row"><div><label for="phone">Mobile number *</label><input id="phone" inputmode="numeric" maxlength="10" autocomplete="tel-national"></div><div><label for="flat">Flat / Building *</label><input id="flat" maxlength="80"></div></div>
+<label for="date">Delivery date *</label><input id="date" type="date">
+<div class="row"><div><label for="time">Preferred time *</label><select id="time"><option value="">Select time</option><option>10 AM – 12 PM</option><option>12 PM – 2 PM</option><option>2 PM – 5 PM</option><option>5 PM – 8 PM</option></select></div><div><label for="occasion">Occasion</label><select id="occasion"><option>Everyday treat</option><option>Birthday</option><option>Anniversary</option><option>Celebration</option><option>Other</option></select></div></div>
 <label for="message">Cake message / special request</label><textarea id="message" maxlength="300" placeholder="e.g. Happy Birthday Aarav"></textarea>
-<p class="small">This site does not collect or store your details. When you tap the button, your order text is sent to WhatsApp for you to review and send. The shop must confirm your order.</p>
+<p class="small">We do not store your details. Tapping the button opens WhatsApp with your order ready to send. The shop will confirm your order.</p>
 <button class="whatsapp" id="orderButton" type="button">Continue to WhatsApp</button>
 </section>
-<section class="panel" id="delivery"><h2 style="margin-top:0">Delivery</h2><p>🏠 Delivery within your society only.</p><p>📅 Advance booking is recommended for custom cakes.</p><p class="small">Add your society name, delivery timings and delivery charges here before publishing.</p></section>
+<section class="panel" id="delivery"><h2 style="margin-top:0">Delivery</h2><p>🏠 Delivery within your society only.</p><p>📅 Please book custom cakes at least one day in advance.</p><p>📞 Questions? Call or WhatsApp <a href="tel:+917776802298">7776802298</a>.</p></section>
 </main>
-<footer><strong>The Sweet Spot</strong><br>Every Bite, A Little Happiness!<br>Society delivery • Orders confirmed on WhatsApp</footer>
+<footer><strong class="serif">The Sweet Spot</strong><br>Every Bite, A Little Happiness!<br>Society delivery • Orders confirmed on WhatsApp • 7776802298<br><button class="link" id="ownerBtn" type="button">Owner login</button></footer>
+
+<dialog id="admin" aria-labelledby="atitle">
+<div class="dhead"><h2 id="atitle">Owner Panel</h2><button class="mini alt" id="closeAdmin" type="button">Close</button></div>
+<div class="dbody">
+<div id="gate"><label for="pin">Enter owner PIN</label><input id="pin" type="password" inputmode="numeric" autocomplete="off"><p class="small" id="pinErr" role="alert"></p><button id="pinGo" type="button" style="margin-top:8px">Open panel</button></div>
+<div id="panelBox" hidden>
+<h3 class="serif" id="formTitle" style="margin:0 0 4px;color:var(--navy)">Add a new item</h3>
+<label for="aName">Item name *</label><input id="aName" maxlength="60" placeholder="e.g. Butterscotch Cake">
+<div class="row"><div><label for="aCat">Category *</label><select id="aCat"><option>Cakes</option><option>Pastries</option><option>Cupcakes</option><option>Other</option></select></div><div><label for="aPrice">Price (₹) *</label><input id="aPrice" type="number" min="1" inputmode="numeric"></div></div>
+<div class="row"><div><label for="aUnit">Details</label><input id="aUnit" maxlength="50" placeholder="e.g. Starting price • 0.5 kg"></div><div><label for="aEmoji">Emoji (if no photo)</label><input id="aEmoji" maxlength="4" placeholder="🍰"></div></div>
+<label for="aImg">Photo (optional)</label><input id="aImg" type="file" accept="image/*">
+<div class="acts" style="margin-top:14px"><button id="aSave" type="button">Save item</button><button class="alt" id="aCancel" type="button">Clear form</button></div>
+<h3 class="serif" style="margin:22px 0 4px;color:var(--navy)">Your items</h3><div id="aList"></div>
+<h3 class="serif" style="margin:22px 0 4px;color:var(--navy)">Make changes live for all customers</h3>
+<p class="small">Changes save on this phone/browser only. To show them to every customer, tap "Copy menu code" and send it to your web developer (or paste it in place of <b>const DEFAULT_MENU=[…];</b> in index.html before uploading).</p>
+<div class="acts"><button class="alt mini" id="aCopy" type="button">Copy menu code</button><button class="danger mini" id="aReset" type="button">Reset to default menu</button><button class="alt mini" id="aOut" type="button">Log out</button></div>
+<textarea id="aCode" readonly hidden style="margin-top:10px;font-size:12px"></textarea>
+</div></div></dialog>
+
 <script>
 "use strict";
-// SHOP SETUP: Enter the shop WhatsApp number with country code 91.
-// Example: "919876543210". Do not include +, spaces or hyphens.
-const SHOP_WHATSAPP = "91XXXXXXXXXX";
-const products = [
- {id:"choc",name:"Chocolate Truffle Cake",price:499,unit:"Starting price • 0.5 kg",emoji:"🍫"},
- {id:"straw",name:"Strawberry Cream Cake",price:499,unit:"Starting price • 0.5 kg",emoji:"🍓"},
- {id:"red",name:"Red Velvet Cake",price:599,unit:"Starting price • 0.5 kg",emoji:"❤️"},
- {id:"pine",name:"Pineapple Cake",price:399,unit:"Starting price • 0.5 kg",emoji:"🍍"},
- {id:"pastry",name:"Chocolate Pastry",price:90,unit:"Per piece",emoji:"🍰"},
- {id:"cupcake",name:"Cupcake",price:70,unit:"Per piece",emoji:"🧁"}
+// ===== SHOP SETUP =====
+const SHOP_WHATSAPP = "917776802298";
+const OWNER_PIN = "1234"; // CHANGE THIS before publishing
+const KEY = "sweetspot_menu_v1";
+const DEFAULT_MENU=[
+ {id:"choc",name:"Chocolate Truffle Cake",cat:"Cakes",price:499,unit:"Starting price • 0.5 kg",emoji:"🍫",img:"",sold:false},
+ {id:"straw",name:"Strawberry Cream Cake",cat:"Cakes",price:499,unit:"Starting price • 0.5 kg",emoji:"🍓",img:"",sold:false},
+ {id:"red",name:"Red Velvet Cake",cat:"Cakes",price:599,unit:"Starting price • 0.5 kg",emoji:"❤️",img:"",sold:false},
+ {id:"pine",name:"Pineapple Cake",cat:"Cakes",price:399,unit:"Starting price • 0.5 kg",emoji:"🍍",img:"",sold:false},
+ {id:"pastry",name:"Chocolate Pastry",cat:"Pastries",price:90,unit:"Per piece",emoji:"🍰",img:"",sold:false},
+ {id:"cupcake",name:"Cupcake",cat:"Cupcakes",price:70,unit:"Per piece",emoji:"🧁",img:"",sold:false}
 ];
-const cart = Object.create(null);
-const byId = id => document.getElementById(id);
-const money = n => "₹" + n.toLocaleString("en-IN");
+const byId=id=>document.getElementById(id);
+const money=n=>"₹"+Number(n).toLocaleString("en-IN");
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+let menu=load(),cat="All",editId=null,pendingImg=null;
+const cart=Object.create(null);
+function load(){try{const s=localStorage.getItem(KEY);if(s){const a=JSON.parse(s);if(Array.isArray(a))return a}}catch(e){}return DEFAULT_MENU.map(x=>({...x}))}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(menu));return true}catch(e){alert("Could not save (storage full or blocked). Try a smaller photo.");return false}}
+
+function renderChips(){
+ const host=byId("chips");host.replaceChildren();
+ ["All",...new Set(menu.map(m=>m.cat))].forEach(c=>{
+  const b=el("button","chip",c);b.type="button";b.setAttribute("aria-pressed",String(c===cat));
+  b.addEventListener("click",()=>{cat=c;renderChips();renderProducts()});host.append(b);
+ });
+}
 function renderProducts(){
- const host=byId("products");
- products.forEach(p=>{
-  const card=document.createElement("article");card.className="card";
-  const art=document.createElement("div");art.className="art";art.setAttribute("aria-hidden","true");art.textContent=p.emoji;
-  const info=document.createElement("div");info.className="info";
-  const title=document.createElement("h3");title.textContent=p.name;
-  const desc=document.createElement("div");desc.className="desc";desc.textContent=p.unit;
-  const price=document.createElement("div");price.className="price";price.textContent=money(p.price);
-  const btn=document.createElement("button");btn.className="add";btn.type="button";btn.textContent="Add to order";btn.addEventListener("click",()=>{cart[p.id]=(cart[p.id]||0)+1;renderCart()});
-  info.append(title,desc,price,btn);card.append(art,info);host.append(card);
+ const host=byId("products");host.replaceChildren();
+ const list=menu.filter(m=>cat==="All"||m.cat===cat);
+ if(!list.length)host.append(el("p","empty","No items yet. Please check back soon."));
+ list.forEach(p=>{
+  const card=el("article","card"),art=el("div","art");art.setAttribute("aria-hidden","true");
+  if(p.img){const i=new Image();i.src=p.img;i.alt="";art.append(i)}else art.textContent=p.emoji||"🍰";
+  const info=el("div","info");
+  const btn=el("button","add",p.sold?"Sold out":"Add to order");btn.type="button";btn.disabled=!!p.sold;
+  btn.addEventListener("click",()=>{cart[p.id]=(cart[p.id]||0)+1;renderCart()});
+  info.append(el("h3","",p.name),el("div","desc",p.unit||p.cat),el("div","price",money(p.price)),btn);
+  card.append(art,info);host.append(card);
  });
 }
 function renderCart(){
  const host=byId("cart");host.replaceChildren();
- const chosen=products.filter(p=>cart[p.id]);
- if(!chosen.length){const p=document.createElement("p");p.className="empty";p.textContent="Your cart is empty. Add an item from the menu.";host.append(p)}
+ const chosen=menu.filter(p=>cart[p.id]);
+ if(!chosen.length)host.append(el("p","empty","Your cart is empty. Add an item from the menu."));
  chosen.forEach(p=>{
-  const line=document.createElement("div");line.className="cartline";
-  const detail=document.createElement("div");const strong=document.createElement("strong");strong.textContent=p.name;const sub=document.createElement("div");sub.textContent=money(p.price)+" × "+cart[p.id];detail.append(strong,sub);
-  const qty=document.createElement("div");qty.className="qty";
-  const minus=document.createElement("button");minus.type="button";minus.textContent="−";minus.setAttribute("aria-label","Remove one "+p.name);minus.addEventListener("click",()=>changeQty(p.id,-1));
-  const count=document.createElement("span");count.textContent=String(cart[p.id]);
-  const plus=document.createElement("button");plus.type="button";plus.textContent="+";plus.setAttribute("aria-label","Add one "+p.name);plus.addEventListener("click",()=>changeQty(p.id,1));
-  qty.append(minus,count,plus);line.append(detail,qty);host.append(line);
+  const line=el("div","cartline"),d=el("div");d.append(el("strong","",p.name),el("div","",money(p.price)+" × "+cart[p.id]));
+  const q=el("div","qty"),m=el("button","","−"),pl=el("button","","+");
+  m.type=pl.type="button";m.setAttribute("aria-label","Remove one "+p.name);pl.setAttribute("aria-label","Add one "+p.name);
+  m.addEventListener("click",()=>changeQty(p.id,-1));pl.addEventListener("click",()=>changeQty(p.id,1));
+  q.append(m,el("span","",String(cart[p.id])),pl);line.append(d,q);host.append(line);
  });
- byId("total").textContent=money(chosen.reduce((sum,p)=>sum+p.price*cart[p.id],0));
+ byId("total").textContent=money(chosen.reduce((s,p)=>s+p.price*cart[p.id],0));
 }
-function changeQty(id,delta){cart[id]=(cart[id]||0)+delta;if(cart[id]<=0)delete cart[id];renderCart()}
+function changeQty(id,d){cart[id]=(cart[id]||0)+d;if(cart[id]<=0)delete cart[id];renderCart()}
+
 function sendOrder(){
- const chosen=products.filter(p=>cart[p.id]);
+ const chosen=menu.filter(p=>cart[p.id]);
  const name=byId("customer").value.trim(),phone=byId("phone").value.trim(),flat=byId("flat").value.trim(),date=byId("date").value,time=byId("time").value;
  if(!chosen.length){alert("Please add at least one item.");return}
  if(!name||!phone||!flat||!date||!time){alert("Please complete all required fields.");return}
  if(!/^[6-9][0-9]{9}$/.test(phone)){alert("Enter a valid 10-digit Indian mobile number.");return}
- if(date < new Date().toLocaleDateString("en-CA")){alert("Choose today or a future delivery date.");return}
- if(!/^91[6-9][0-9]{9}$/.test(SHOP_WHATSAPP)){alert("Shop setup required: the owner must add a valid WhatsApp number in the website settings.");return}
- const total=chosen.reduce((sum,p)=>sum+p.price*cart[p.id],0);
+ if(date<new Date().toLocaleDateString("en-CA")){alert("Choose today or a future delivery date.");return}
+ const total=chosen.reduce((s,p)=>s+p.price*cart[p.id],0);
  const lines=chosen.map(p=>"• "+p.name+" × "+cart[p.id]+" = "+money(p.price*cart[p.id])).join("\n");
- const message=[
-  "Hello The Sweet Spot! I would like to request an order:",
-  "",lines,"","Estimated total: "+money(total),"","Name: "+name,"Customer mobile: "+phone,
-  "Flat / Building: "+flat,"Delivery date: "+date,"Preferred time: "+time,
-  "Occasion: "+byId("occasion").value,"Special request: "+(byId("message").value.trim()||"None"),
-  "","Please confirm availability, final price and delivery."
- ].join("\n");
- const url="https://wa.me/"+SHOP_WHATSAPP+"?text="+encodeURIComponent(message);
- window.open(url,"_blank","noopener,noreferrer");
+ const msg=["Hello The Sweet Spot! I would like to request an order:","",lines,"","Estimated total: "+money(total),"","Name: "+name,"Customer mobile: "+phone,"Flat / Building: "+flat,"Delivery date: "+date,"Preferred time: "+time,"Occasion: "+byId("occasion").value,"Special request: "+(byId("message").value.trim()||"None"),"","Please confirm availability, final price and delivery."].join("\n");
+ window.open("https://wa.me/"+SHOP_WHATSAPP+"?text="+encodeURIComponent(msg),"_blank","noopener,noreferrer");
 }
 byId("orderButton").addEventListener("click",sendOrder);
-const dateField=byId("date");const now=new Date();dateField.min=new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
-renderProducts();renderCart();
+const now=new Date();byId("date").min=new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
+
+// ===== OWNER PANEL =====
+const dlg=byId("admin");
+byId("ownerBtn").addEventListener("click",()=>{byId("pin").value="";byId("pinErr").textContent="";byId("gate").hidden=false;byId("panelBox").hidden=true;dlg.showModal()});
+byId("closeAdmin").addEventListener("click",()=>dlg.close());
+byId("aOut").addEventListener("click",()=>dlg.close());
+byId("pinGo").addEventListener("click",()=>{
+ if(byId("pin").value===OWNER_PIN){byId("gate").hidden=true;byId("panelBox").hidden=false;renderAdmin()}
+ else byId("pinErr").textContent="Wrong PIN. Try again.";
+});
+function clearForm(){editId=null;pendingImg=null;["aName","aPrice","aUnit","aEmoji"].forEach(i=>byId(i).value="");byId("aImg").value="";byId("aCat").value="Cakes";byId("formTitle").textContent="Add a new item"}
+function readImg(file){return new Promise(res=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,480/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext("2d").drawImage(im,0,0,c.width,c.height);res(c.toDataURL("image/jpeg",.75))};im.onerror=()=>res("");im.src=r.result};r.onerror=()=>res("");r.readAsDataURL(file)})}
+byId("aImg").addEventListener("change",async e=>{const f=e.target.files[0];pendingImg=f?await readImg(f):null});
+byId("aCancel").addEventListener("click",clearForm);
+byId("aSave").addEventListener("click",()=>{
+ const name=byId("aName").value.trim(),price=Number(byId("aPrice").value);
+ if(!name||!(price>0)){alert("Enter item name and a valid price.");return}
+ const old=menu.find(m=>m.id===editId);
+ const item={id:editId||"i"+Date.now(),name,cat:byId("aCat").value,price,unit:byId("aUnit").value.trim(),emoji:byId("aEmoji").value.trim()||"🍰",img:pendingImg!==null?pendingImg:(old?old.img:""),sold:old?old.sold:false};
+ if(old)Object.assign(old,item);else menu.push(item);
+ if(save()){clearForm();renderAdmin();renderChips();renderProducts();renderCart()}
+});
+function renderAdmin(){
+ const host=byId("aList");host.replaceChildren();
+ if(!menu.length)host.append(el("p","empty","No items. Add your first item above."));
+ menu.forEach(m=>{
+  const row=el("div","item"),t=el("div");t.append(el("strong","",m.name),el("div","small",m.cat+" • "+money(m.price)+(m.sold?" • Sold out":"")));
+  const a=el("div","acts"),e=el("button","mini alt","Edit"),s=el("button","mini alt",m.sold?"Mark available":"Mark sold out"),d=el("button","mini danger","Delete");
+  e.type=s.type=d.type="button";
+  e.addEventListener("click",()=>{editId=m.id;pendingImg=null;byId("aName").value=m.name;byId("aCat").value=m.cat;byId("aPrice").value=m.price;byId("aUnit").value=m.unit||"";byId("aEmoji").value=m.emoji||"";byId("formTitle").textContent="Edit: "+m.name;byId("aName").focus()});
+  s.addEventListener("click",()=>{m.sold=!m.sold;save();renderAdmin();renderProducts()});
+  d.addEventListener("click",()=>{if(confirm("Delete "+m.name+"?")){menu=menu.filter(x=>x!==m);delete cart[m.id];save();renderAdmin();renderChips();renderProducts();renderCart()}});
+  a.append(e,s,d);row.append(t,a);host.append(row);
+ });
+}
+byId("aCopy").addEventListener("click",async()=>{
+ const code="const DEFAULT_MENU="+JSON.stringify(menu)+";",box=byId("aCode");box.hidden=false;box.value=code;box.select();
+ try{await navigator.clipboard.writeText(code)}catch(e){}
+});
+byId("aReset").addEventListener("click",()=>{if(confirm("Reset menu to the default items? Your added items will be removed.")){menu=DEFAULT_MENU.map(x=>({...x}));save();cat="All";clearForm();renderAdmin();renderChips();renderProducts();renderCart()}});
+
+renderChips();renderProducts();renderCart();
 </script>
-</body></html>
+</body>
+</html>
